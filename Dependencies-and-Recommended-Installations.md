@@ -5,7 +5,7 @@
 [RepeatMasker](https://www.repeatmasker.org) <br />
 [RM_TRIPS](https://github.com/clbutler/RM_TRIPS) <br />
 
-#Recommended installation for [EDTA](https://github.com/oushujun/EDTA) <br />
+# Recommended installation for [EDTA](https://github.com/oushujun/EDTA) <br />
 
 Download the latest EDTA. <br />
 ```
